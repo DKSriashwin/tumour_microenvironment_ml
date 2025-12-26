@@ -1,0 +1,56 @@
+
+======================================================================
+CANCER RNA-SEQ CLASSIFICATION - MODEL EVALUATION RESULTS
+======================================================================
+
+Test Set Size: 6 samples
+Evaluation Date: 2025-12-25 14:44:56
+
+----------------------------------------------------------------------
+RANDOM FOREST CLASSIFIER
+----------------------------------------------------------------------
+
+Accuracy:  1.0000 (100.00%)
+Precision: 1.0000 (100.00%)
+Recall:    1.0000 (100.00%)
+F1-Score:  1.0000 (100.00%)
+Specificity: 1.0000 (100.00%)
+
+Confusion Matrix:
+                Predicted
+                Normal  Tumor
+Actual Normal        3      0
+        Tumor        0      3
+
+----------------------------------------------------------------------
+SUPPORT VECTOR MACHINE (SVM) - RBF KERNEL
+----------------------------------------------------------------------
+
+Accuracy:  1.0000 (100.00%)
+Precision: 1.0000 (100.00%)
+Recall:    1.0000 (100.00%)
+F1-Score:  1.0000 (100.00%)
+Specificity: 1.0000 (100.00%)
+
+Confusion Matrix:
+                Predicted
+                Normal  Tumor
+Actual Normal        3      0
+        Tumor        0      3
+
+----------------------------------------------------------------------
+INTERPRETATION
+----------------------------------------------------------------------
+
+Accuracy: Overall percentage of correct predictions
+Precision: Of predicted tumors, how many are actually tumors
+Recall: Of actual tumors, how many were correctly identified
+F1-Score: Harmonic mean of precision and recall
+Specificity: Of actual normal samples, how many were correctly identified
+
+Confusion Matrix:
+- True Negative (TN): Normal samples correctly predicted as Normal
+- False Positive (FP): Normal samples incorrectly predicted as Tumor
+- False Negative (FN): Tumor samples incorrectly predicted as Normal
+- True Positive (TP): Tumor samples correctly predicted as Tumor
+
